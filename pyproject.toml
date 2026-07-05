@@ -1,0 +1,11 @@
+[project]
+name = "snippet-manager"
+version = "1.0.0"
+description = "Tag-based code snippet manager"
+requires-python = ">=3.10"
+
+[tool.ruff]
+line-length = 100
+
+[tool.mypy]
+strict = false
